@@ -1,0 +1,58 @@
+{
+  "title": "Questionnaire sur Game of Thrones",
+  "minimumScore": 7,
+  "successMessage": "Félicitations ! Vous êtes un véritable fan de Game of Thrones.",
+  "failureMessage": "Vous avez encore des choses à apprendre sur Westeros.",
+  "questions": [
+    {
+      "question": "Quel est le nom de la maison dont le blason est un loup géant ?",
+      "choices": ["Maison Lannister", "Maison Stark", "Maison Targaryen", "Maison Baratheon"],
+      "answer": "Maison Stark"
+    },
+    {
+      "question": "Qui est connu sous le surnom de 'Le Roi de la Nuit' ?",
+      "choices": ["Jon Snow", "Ned Stark", "Le Night King", "Tyrion Lannister"],
+      "answer": "Le Night King"
+    },
+    {
+      "question": "Quel est le nom du dragon de Daenerys Targaryen ?",
+      "choices": ["Drogon", "Rhaegal", "Viserion", "Smaug"],
+      "answer": "Drogon"
+    },
+    {
+      "question": "Qui a tué Joffrey Baratheon ?",
+      "choices": ["Sansa Stark", "Tyrion Lannister", "Olenna Tyrell", "Arya Stark"],
+      "answer": "Olenna Tyrell"
+    },
+    {
+      "question": "Quel personnage est surnommé 'La Mère des Dragons' ?",
+      "choices": ["Cersei Lannister", "Daenerys Targaryen", "Sansa Stark", "Brienne de Tarth"],
+      "answer": "Daenerys Targaryen"
+    },
+    {
+      "question": "Quel est le nom de la forteresse des Stark ?",
+      "choices": ["Peyredragon", "Winterfell", "Port-Réal", "Harrenhal"],
+      "answer": "Winterfell"
+    },
+    {
+      "question": "Qui est le bâtard légitimé de Ned Stark ?",
+      "choices": ["Jon Snow", "Robb Stark", "Bran Stark", "Rickon Stark"],
+      "answer": "Jon Snow"
+    },
+    {
+      "question": "Quel personnage est célèbre pour sa phrase 'Un Lannister paie toujours ses dettes' ?",
+      "choices": ["Jaime Lannister", "Tyrion Lannister", "Cersei Lannister", "Tywin Lannister"],
+      "answer": "Tyrion Lannister"
+    },
+    {
+      "question": "Quel est le nom de l'épée en acier valyrien de Jon Snow ?",
+      "choices": ["Longclaw", "Oathkeeper", "Ice", "Needle"],
+      "answer": "Longclaw"
+    },
+    {
+      "question": "Qui est le Seigneur de Winterfell à la fin de la série ?",
+      "choices": ["Jon Snow", "Bran Stark", "Sansa Stark", "Arya Stark"],
+      "answer": "Sansa Stark"
+    }
+  ]
+}
